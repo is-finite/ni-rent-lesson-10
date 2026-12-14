@@ -35,6 +35,16 @@ Data is loaded from JSON files in the ``data/`` directory, then transformed into
 typed model instances. This keeps business operations explicit and easier to
 test than working with raw dictionaries.
 
+Example:
+-------
+    >>> from src.manager import Manager
+    >>> from src.models import Parameters
+    >>> manager = Manager(Parameters())
+    >>> manager.get_annual_balance(year=2025)
+    6490.0
+    >>> manager.get_debtors("apart-polanka", year=2025, month=1)
+    []
+
 Highlights
 ----------
 - Strongly typed domain models for safer data handling.
